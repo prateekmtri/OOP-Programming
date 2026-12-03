@@ -70,6 +70,3 @@ obj2.show_rental_details()
 print()
 obj3.show_rental_details()     
                
-                 
-    
-             
