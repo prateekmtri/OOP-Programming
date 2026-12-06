@@ -50,6 +50,8 @@ class ExpressDelivery(CourierShipment):
         if self.weight_kg >= 10:
             discount = total *10/100
             return total - discount
+        else:
+            return total
         
     def show_shipment_details(self):
         super().show_shipment_details()
